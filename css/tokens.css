@@ -1,0 +1,154 @@
+/* ================================================================
+   Anomalica design tokens
+   Shared colour palette and typography definitions.
+   These values match the main Anomalica site so both applications
+   feel like the same family.
+   ================================================================ */
+
+/* Raw palette */
+@theme {
+  /* Teal scale */
+  --color-teal-950: #031F1F;
+  --color-teal-900: #064D4D;
+  --color-teal-800: #085E5E;
+  --color-teal-700: #0B6E6E;
+  --color-teal-600: #0E8888;
+  --color-teal-500: #14A3A3;
+  --color-teal-400: #4BB8B8;
+  --color-teal-300: #72D3D3;
+  --color-teal-200: #A8E3E3;
+  --color-teal-100: #D1F1F1;
+  --color-teal-50: #EDF8F8;
+
+  /* Warm neutrals */
+  --color-paper: #F8F6F1;
+  --color-bone: #E9E5DC;
+  --color-fog: #D6D2C9;
+  --color-stone: #B5B0A6;
+  --color-pebble: #8A8579;
+  --color-slate: #5E5A50;
+  --color-graphite: #3D3B35;
+  --color-charcoal: #2A2926;
+  --color-ink: #1E1D19;
+
+  /* Accents */
+  --color-copper: #B35A28;
+  --color-copper-light: #D4915E;
+
+  /* Semantic tokens */
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-muted: var(--primary-muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-container: var(--accent-container);
+  --color-on-accent-container: var(--on-accent-container);
+  --color-accent-hover: var(--accent-hover);
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+  --color-warning: var(--warning);
+  --color-on-warning: var(--on-warning);
+  --color-warning-container: var(--warning-container);
+  --color-on-warning-container: var(--on-warning-container);
+  --color-success: var(--success);
+  --color-on-success: var(--on-success);
+  --color-success-container: var(--success-container);
+  --color-on-success-container: var(--on-success-container);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-surface-raised: var(--surface-raised);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-secondary: var(--on-surface-secondary);
+  --color-on-surface-muted: var(--on-surface-muted);
+  --color-border: var(--border-color);
+  --color-border-strong: var(--border-strong);
+
+  /* Font families */
+  --font-ui: "Outfit", sans-serif;
+  --font-content: "Noto Sans", sans-serif;
+}
+
+/* Light mode */
+:root {
+  --primary: #0B6E6E;
+  --on-primary: #FFFFFF;
+  --primary-container: #D1F1F1;
+  --on-primary-container: #064D4D;
+  --primary-hover: #085E5E;
+  --primary-muted: #72D3D3;
+
+  --accent: #B35A28;
+  --on-accent: #FFFFFF;
+  --accent-container: #F5E0CC;
+  --on-accent-container: #7A3E1A;
+  --accent-hover: #9A4D22;
+
+  --error: #B83230;
+  --on-error: #FFFFFF;
+  --error-container: #FDEAEA;
+  --on-error-container: #7A1F1E;
+
+  --warning: #D49F3D;
+  --on-warning: #FFFFFF;
+  --warning-container: #FDF3E0;
+  --on-warning-container: #7A5A1A;
+
+  --success: #2D7D46;
+  --on-success: #FFFFFF;
+  --success-container: #E6F4EA;
+  --on-success-container: #1A5C2E;
+
+  --surface: #FFFFFF;
+  --surface-alt: #F8F6F1;
+  --surface-raised: #F8F6F1;
+  --on-surface: #3D3B35;
+  --on-surface-secondary: #5E5A50;
+  --on-surface-muted: #B5B0A6;
+  --border-color: #D6D2C9;
+  --border-strong: #B5B0A6;
+}
+
+/* Dark mode */
+.dark {
+  --primary: #4BB8B8;
+  --on-primary: #141413;
+  --primary-container: #1E2422;
+  --on-primary-container: #4BB8B8;
+  --primary-hover: #72D3D3;
+  --primary-muted: #085E5E;
+
+  --accent: #E8A878;
+  --on-accent: #1E1D19;
+  --accent-container: #2A1E15;
+  --on-accent-container: #E8A878;
+  --accent-hover: #F0BD96;
+
+  --error: #E57373;
+  --on-error: #1E1D19;
+  --error-container: #2C1A1A;
+  --on-error-container: #E57373;
+
+  --warning: #F0C86A;
+  --on-warning: #1E1D19;
+  --warning-container: #2A2214;
+  --on-warning-container: #F0C86A;
+
+  --success: #6ABF82;
+  --on-success: #1E1D19;
+  --success-container: #1A2A1E;
+  --on-success-container: #6ABF82;
+
+  --surface: #1C1B19;
+  --surface-alt: #141413;
+  --surface-raised: #242320;
+  --on-surface: #C8C4BC;
+  --on-surface-secondary: #8A8579;
+  --on-surface-muted: #5E5A50;
+  --border-color: #2E2D28;
+  --border-strong: #3D3B35;
+}
