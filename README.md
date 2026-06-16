@@ -4,8 +4,10 @@ Shared visual identity for all Anomalica applications. This repository is the si
 
 ## Contents
 
+- `visual-identity.md` - the authoritative visual-identity reference (logo, colour, typography, name treatment)
 - `logo/` - the triangle mark, the full wordmark, and favicon variants
 - `css/tokens.css` - colour palette, font definitions, semantic tokens, and light/dark mode values
+- `design-board/` - working brand board, typography samples, and language-coverage analysis
 
 ## Usage
 
@@ -13,4 +15,4 @@ Any Anomalica application that needs to look like Anomalica imports from this re
 
 ## Reference
 
-The visual identity is defined in [decision 0024](../anomalica/decisions/0024-visual-identity.md) in the meta repository.
+The visual identity is fully specified in [`visual-identity.md`](visual-identity.md), the authoritative reference (moved here from meta-repository decision 0024 in the 2026-06 decision-records reorganisation).
